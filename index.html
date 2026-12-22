@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="E3 Research and Media Services — national and international news, research and analysis covering Energy, Economy and Environment.">
+<title>E3 Research &amp; Media Services | E3 News</title>
+<style>
+:root{--navy:#102b46;--blue:#17486d;--red:#c73535;--gold:#e5b653;--ink:#1d2935;--muted:#657487;--paper:#f3f6f9;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit}.topline{background:#0a2035;color:#dce7f0;padding:7px 5%;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:var(--navy);color:white;padding:26px 5% 22px}.brand{max-width:1200px;margin:auto;display:flex;align-items:center;gap:16px}.logo{width:62px;height:62px;border:2px solid var(--gold);border-radius:10px;display:grid;place-items:center;font-size:25px;font-weight:800;color:var(--gold);letter-spacing:-2px}.brand h1{font-size:clamp(20px,3vw,30px);line-height:1.2;margin:0;letter-spacing:.4px}.brand p{margin:7px 0 0;color:#d3e0eb;font-size:13px;letter-spacing:1.5px;text-transform:uppercase}
+nav{background:var(--blue);padding:0 5%;position:sticky;top:0;z-index:5;box-shadow:0 3px 10px #0002}.navinner{max-width:1200px;margin:auto;display:flex;gap:25px;overflow-x:auto;white-space:nowrap}nav a{display:block;color:white;text-decoration:none;padding:14px 0;font-size:13px;font-weight:700}nav a:hover{color:var(--gold)}
+.ticker{background:var(--red);color:white;padding:10px 5%;font-size:13px;font-weight:bold}.ticker span{background:white;color:var(--red);padding:4px 8px;margin-right:10px;border-radius:2px}
+main{max-width:1200px;margin:30px auto;padding:0 20px}.intro{background:white;border-radius:10px;padding:25px;margin-bottom:28px;border:1px solid #e5eaf0}.eyebrow{color:var(--red);font-weight:800;text-transform:uppercase;font-size:11px;letter-spacing:1.5px}.intro h2{font-size:clamp(25px,4vw,38px);line-height:1.2;margin:8px 0}.intro p{color:var(--muted);max-width:760px;margin:10px 0 0}
+.sectionhead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:28px 0 15px}.sectionhead h2{font-size:21px;margin:0;border-left:5px solid var(--red);padding-left:12px}.search{width:min(100%,270px);padding:11px 13px;border:1px solid #d5dde6;border-radius:6px;font-size:14px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.filters button{border:1px solid #d3dce5;background:white;color:var(--blue);padding:8px 13px;border-radius:20px;cursor:pointer;font-weight:700;font-size:12px}.filters button.active,.filters button:hover{background:var(--blue);color:white;border-color:var(--blue)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.card{background:white;border:1px solid #e5eaf0;border-radius:9px;overflow:hidden;box-shadow:0 4px 14px #18334b0a}.placeholder{height:155px;background:linear-gradient(135deg,#dce7ef,#eef2f6);display:grid;place-items:center;color:#547087;font-size:24px;font-weight:800;letter-spacing:2px}.content{padding:17px}.tag{color:var(--red);font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:1px}.content h3{font-size:18px;line-height:1.35;margin:8px 0}.content p{font-size:13px;color:var(--muted);margin:0 0 13px}.read{font-size:13px;color:var(--blue);font-weight:800;text-decoration:none}.read:hover{text-decoration:underline}.note{background:#fff8e8;border:1px solid #f0dfb9;padding:13px 16px;border-radius:7px;color:#73551d;font-size:12px;margin-top:18px}
+.aboutgrid{display:grid;grid-template-columns:1.2fr 1fr;gap:18px;margin-top:32px}.panel{background:white;border:1px solid #e5eaf0;border-radius:9px;padding:23px}.panel h2{margin:0 0 10px;font-size:20px}.panel p{margin:0;color:var(--muted);font-size:14px}.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}.pillar{background:#f0f4f8;padding:13px 8px;text-align:center;border-radius:6px;font-weight:800;color:var(--blue);font-size:12px}
+footer{background:#0a2035;color:#dce7f0;margin-top:45px;padding:30px 5%;text-align:center}footer strong{color:white}footer p{font-size:12px;margin:5px}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.aboutgrid{grid-template-columns:1fr}}
+@media(max-width:540px){.grid{grid-template-columns:1fr}.brand{align-items:flex-start}.logo{width:50px;height:50px;font-size:21px;flex:none}.sectionhead{align-items:flex-start;flex-direction:column}.search{width:100%}.pillars{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="topline"><span>INDEPENDENT RESEARCH &amp; MEDIA</span><span>National • International • Analysis</span></div>
+<header><div class="brand"><div class="logo">E3</div><div><h1>E3 RESEARCH AND MEDIA SERVICES</h1><p>Energy&nbsp; • &nbsp;Economy&nbsp; • &nbsp;Environment</p></div></div></header>
+<nav><div class="navinner">
+<a href="#home">HOME</a><a href="#latest">LATEST NEWS</a><a href="#pakistan">PAKISTAN</a><a href="#world">WORLD</a><a href="#economy">ECONOMY</a><a href="#environment">ENVIRONMENT</a><a href="#research">RESEARCH</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a>
+</div></nav>
+<div class="ticker"><span>E3 NEWS DESK</span> Your source for national and international developments</div>
+<main id="home">
+<section class="intro"><div class="eyebrow">Welcome to E3 News</div><h2>News, research and insight for a changing world.</h2><p>E3 Research and Media Services covers national and international developments, with a focus on energy, economy and environment. Explore our news desk and research updates.</p></section>
+<section id="latest">
+<div class="sectionhead"><h2>Latest News &amp; Updates</h2><input class="search" id="search" type="search" placeholder="Search articles..." aria-label="Search articles"></div>
+<div class="filters" id="filters">
+<button class="active" data-category="All">All</button><button data-category="Pakistan">Pakistan</button><button data-category="International">International</button><button data-category="Economy">Economy</button><button data-category="Environment">Environment</button><button data-category="Research">Research</button>
+</div>
+<div class="grid" id="articles"></div>
+<div class="note"><strong>Editorial note:</strong> These are sample placeholders to help set up your website, not real news reports. Replace them with fact-checked articles and add source links before publishing.</div>
+</section>
+<section class="aboutgrid" id="about">
+<div class="panel"><h2>About E3 Research and Media Services</h2><p>E3 stands for Energy, Economy and Environment. Our aim is to share reliable information, research, analysis and media content on issues shaping Pakistan and the wider world.</p><div class="pillars"><div class="pillar">ENERGY</div><div class="pillar">ECONOMY</div><div class="pillar">ENVIRONMENT</div></div></div>
+<div class="panel" id="research"><h2>Research &amp; Analysis</h2><p>Explore explainers, policy perspectives, research findings and informed analysis. Each published item should identify its author, publication date and sources.</p></div>
+</section>
+<section class="panel" id="contact" style="margin-top:18px"><h2>Contact the E3 News Desk</h2><p>For news tips, research enquiries and media correspondence, contact: <strong>your-email@example.com</strong></p><p style="margin-top:8px;font-size:12px">Replace this placeholder with your official company email before publishing.</p></section>
+</main>
+<footer><strong>E3 RESEARCH AND MEDIA SERVICES</strong><p>Energy • Economy • Environment</p><p>National &amp; International News, Research and Analysis</p><p>© 2026 E3 Research and Media Services. All rights reserved.</p></footer>
+<script>
+const articles=[
+ {title:"Pakistan News — Add Your Latest Headline",category:"Pakistan",description:"Replace this sample text with a concise, verified summary of a national news story.",date:"Add publication date"},
+ {title:"World News — Add an International Headline",category:"International",description:"Publish an accurate summary of an international development and link to reliable sources.",date:"Add publication date"},
+ {title:"Economic Update — Add Your Report",category:"Economy",description:"Share a verified update on markets, trade, public finance or economic policy.",date:"Add publication date"},
+ {title:"Environment — Add Your Latest Update",category:"Environment",description:"Cover climate, conservation, pollution, water and other environmental developments.",date:"Add publication date"},
+ {title:"Research & Analysis — Add a New Insight",category:"Research",description:"Introduce a research paper, policy brief, interview or evidence-based analysis.",date:"Add publication date"},
+ {title:"Energy News — Add a Sector Update",category:"Economy",description:"Share a sourced update about energy policy, electricity, renewables or industry.",date:"Add publication date"}
+];
+let category="All";
+function render(){
+ const q=document.getElementById("search").value.toLowerCase();
+ const items=articles.filter(a=>(category==="All"||a.category===category)&&(`${a.title} ${a.description} ${a.category}`).toLowerCase().includes(q));
+ document.getElementById("articles").innerHTML=items.length?items.map(a=>`<article class="card"><div class="placeholder">E3 NEWS</div><div class="content"><div class="tag">${a.category}</div><h3>${a.title}</h3><p>${a.description}</p><a class="read" href="#contact">Contact the news desk →</a></div></article>`).join(""):"<p>No matching articles. Try another search.</p>";
+}
+document.getElementById("search").addEventListener("input",render);
+document.getElementById("filters").addEventListener("click",e=>{if(e.target.matches("button")){category=e.target.dataset.category;document.querySelectorAll(".filters button").forEach(b=>b.classList.toggle("active",b===e.target));render();}});
+render();
+</script>
+</body>
+</html>
